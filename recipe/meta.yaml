@@ -3,7 +3,7 @@
 
 package:
   name: r-rtables.officer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3ee48ca00a15718665c26903012ac98f58bd3bd479a1321640ff7d3e63f563fd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
